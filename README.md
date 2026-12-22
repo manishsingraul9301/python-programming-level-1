@@ -1,40 +1,28 @@
 
-import string
+# Python Programming Level 1
 
-def count_words(sentence):
-    return len(sentence.split())
+## Project Description
+This project is developed using Python 3.
 
-def longest_word(sentence):
-    words = sentence.split()
-    if not words:
-        return "No words found"
-    words = [w.strip(string.punctuation) for w in words]
-    return max(words, key=len)
+It takes a sentence and a number from the user and performs different operations.
 
-def reverse_sentence(sentence):
-    return sentence[::-1]
+## Features
+1. Counts the total words in a sentence.
+2. Finds the longest word.
+3. Reverses the sentence.
+4. Checks whether a number is prime.
 
-def is_prime(number):
-    if number <= 1:
-        return False
-    for i in range(2, int(number ** 0.5) + 1):
-        if number % i == 0:
-            return False
-    return True
+## Technologies Used
+- Python 3
 
-def main():
-    sentence = input("Enter a sentence: ")
-    number = int(input("Enter a number: "))
+## How to Run
+1. Install Python 3.
+2. Open the terminal.
+3. Run this command:
 
-    print("\n--- RESULTS ---")
-    print("Word Count:", count_words(sentence))
-    print("Longest Word:", longest_word(sentence))
-    print("Reversed Sentence:", reverse_sentence(sentence))
+   python Main.py
 
-    if is_prime(number):
-        print(number, "is a Prime Number")
-    else:
-        print(number, "is not a Prime Number")
+4. Enter a sentence and a number.
 
-if __name__ == "__main__":
-    main()
+## Author
+Manish Singraul
